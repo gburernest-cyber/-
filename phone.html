@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Перші кроки українців у Швейцарії · Телефон</title><meta name="theme-color" content="#ffffff">
+<style>
+*{box-sizing:border-box}body{margin:0;display:flex;height:100dvh;color:#192f50;font:16px/1.5 "Segoe UI",Arial,sans-serif}button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;display:flex;align-items:center;gap:11px;border-radius:12px;padding:10px;text-align:left}button:hover{background:#e5effc}button:focus-visible,textarea:focus-visible{outline:2px solid #4284ee}svg{flex:none}aside{width:294px;flex:none;background:#f3f7fd;border-right:1px solid #e4ebf5;padding:26px 18px 14px;display:flex;flex-direction:column}header,footer,.row{display:flex;align-items:center;gap:12px}header{padding:0 6px;font-size:16px;line-height:1.28;letter-spacing:-.3px}header strong{max-width:184px}.blue{background:#2164db;color:white;justify-content:center;font-weight:600}.blue:hover{background:#1553c1}#add{margin:30px 2px 17px;padding:13px}nav{overflow:auto;flex:1}nav button{width:100%;font-size:15px;color:#354963}nav button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}nav svg,footer svg{color:#627c9e}nav small{display:block;margin:19px 10px 6px;color:#647898;font-weight:600}nav .active{background:#dceaff;color:#144fb8}footer{border-top:1px solid #dce5f2;padding-top:12px;font-size:15px}main{flex:1;min-width:0;display:flex;flex-direction:column}.top{padding:18px 26px;justify-content:space-between}.badge{display:flex;gap:9px;align-items:center;font-size:14px;color:#516780}.flag{width:22px;height:15px;border-radius:3px;background:linear-gradient(#2173de 50%,#ffda43 50%)}#view{overflow:auto;flex:1;display:flex;flex-direction:column;padding:12px 24px 30px}.wrap{width:min(100%,800px);margin:auto}#welcome{text-align:center}.art{width:min(440px,100%);display:block;margin:0 auto 18px}h1{font-size:clamp(28px,3vw,42px);letter-spacing:-1.4px;line-height:1.15;margin:0}p{margin:12px 0;color:#596e8a}#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:36px}#cards button{border:1px solid #dfe7f2;padding:18px;align-items:start;flex-direction:column;font-size:16px;font-weight:500;line-height:1.4;box-shadow:0 3px 8px #24457206;border-radius:18px}#cards button:hover{border-color:#92b8ff;background:#f8fbff}.icon{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;margin-bottom:3px}.bottom{padding:12px 24px 19px}.composer{border:1px solid #cfdced;border-radius:26px;padding:12px 14px 12px 22px;box-shadow:0 5px 24px #1f447a0e;gap:6px}.composer:focus-within{border-color:#89b2f2}textarea{width:100%;resize:none;border:none;outline:none!important;padding:7px 0;line-height:26px;background:none}textarea::placeholder{color:#7688a1}.composer button{border-radius:50%;padding:11px}#mic{color:#425d80}.bottom small{display:block;text-align:center;margin-top:12px;color:#667a94;font-size:13px}#messages{margin:0 auto;white-space:pre-wrap;overflow-wrap:anywhere}.bubble{padding:14px 18px;margin:18px 0;max-width:85%;border-radius:20px}.me{background:#eaf2ff;margin-left:auto;width:fit-content}.bot{padding-left:0}.bot b{color:#2361c6;display:block;margin-bottom:6px}dialog{color:inherit;max-width:min(400px,90vw);border:0;border-radius:20px;padding:26px}dialog::backdrop,#shade{background:#102b5144}#shade,[hidden]{display:none!important}body.fold aside{display:none}#voice{flex:1;color:#b33943;font-size:14px}#close{display:none}
+@media(max-width:1050px){aside{width:265px}#cards{grid-template-columns:1fr 1fr}#cards button{flex-direction:row;align-items:center;padding:12px}.art{max-width:340px}}
+@media all{aside{display:none;position:fixed;inset:0 auto 0 0;z-index:3;width:min(315px,90vw)}body.open aside{display:flex}body.open #shade{display:block!important;position:fixed;inset:0;z-index:2}#close{display:flex}.top{padding:8px 14px}#view,.bottom{padding:10px 15px}.art{width:min(320px,75vw)}#cards{margin-top:22px;gap:9px}#cards button{font-size:14px;flex-direction:column;align-items:start;gap:6px}.icon{width:33px;height:33px}p{font-size:15px}.composer{padding:7px 8px 7px 16px}.bottom small{font-size:12px}.composer button{padding:9px}}
+html{background:#eaf1fb;display:grid;place-items:center;min-height:100dvh}
+body{background:white;position:relative;width:100vw;overflow:hidden;height:100vh;height:100dvh;-webkit-tap-highlight-color:transparent}
+main{width:100%;height:100%;min-height:0}
+.top{padding:calc(9px + env(safe-area-inset-top)) 12px 9px;border-bottom:1px solid #eaf0f8;gap:4px}
+.top button,.composer button,#close,nav button{min-height:44px;min-width:44px;justify-content:center}
+nav button{justify-content:flex-start}
+.brand{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.22;letter-spacing:-.25px}
+.brand svg{width:35px;height:35px}
+#fresh{color:#2164db;background:#edf4ff;border-radius:50%}
+body.open #shade,aside{position:absolute}
+aside{width:min(320px,93%);padding:calc(18px + env(safe-area-inset-top)) 14px calc(12px + env(safe-area-inset-bottom))}
+aside header{gap:7px;font-size:14px}
+#view{padding:14px 18px;overscroll-behavior:contain}
+#welcome{flex:none}
+.art{width:90%;max-width:318px;margin-bottom:19px}
+h1{font-size:clamp(23px,6.8vw,29px);letter-spacing:-.85px}
+#welcome p{max-width:285px;margin:10px auto 0;line-height:1.45}
+#cards{gap:11px;margin-top:26px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#cards button{border-radius:17px;padding:14px;gap:10px;line-height:1.32;font-size:15px;font-weight:500;overflow-wrap:anywhere}
+.icon{width:36px;height:36px;margin:0}
+.bottom{padding:10px 14px calc(12px + env(safe-area-inset-bottom));background:white}
+.bottom small{margin-top:9px}
+.composer{border-radius:28px;padding:6px 6px 6px 16px;gap:3px}
+textarea{min-width:0;font-size:16px}
+.bubble{max-width:90%}
+@media(min-width:600px) and (min-height:540px){
+body{width:410px;height:min(864px,calc(100dvh - 44px));border:8px solid #172940;border-radius:44px;box-shadow:0 22px 60px #22406a30}
+}
+@media(max-height:760px),(max-width:355px){
+.art{width:72%;margin-bottom:10px}
+#cards{margin-top:16px;gap:8px}
+#cards button{padding:10px;gap:6px;font-size:14px}
+.icon{width:32px;height:32px}
+#view{padding:10px 14px}
+.brand{font-size:13px;gap:4px}
+.brand svg{width:27px}
+.bottom{padding-top:4px}
+}
+@media(max-height:500px){.art{display:none}.bottom small{display:none}.top{padding-block:4px}}#status{font-size:14px;text-align:center;color:#36577d;margin-bottom:6px}#status:empty{display:none}button:disabled{opacity:.55;cursor:wait}#status button{display:inline;padding:4px;color:#1553c1;text-decoration:underline}</style>
+<div id="shade"></div>
+<aside>
+<header><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="30" cy="12" r="9" fill="#ffce39"/><path d="M1 35 17 7l9 16 5-8 13 20Z" fill="#2165df"/><path d="m11 22 6-10 6 11-6-4Z" fill="white"/><path d="M1 36Q18 27 43 36Q21 33 10 41Z" fill="#ffc932"/></svg><strong>Перші кроки українців у Швейцарії</strong><button id="close" aria-label="Закрити" data-i="x"></button></header>
+<button class="blue" id="add" data-i="plus">Новий чат</button>
+<nav id="historyList"></nav>
+<footer><button id="help" data-i="help">Про помічника</button></footer>
+</aside>
+<main>
+<div class="row top"><button id="menu" data-i="panel" aria-label="Історія чатів"></button><div class="brand"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="30" cy="12" r="9" fill="#ffce39"/><path d="M1 35 17 7l9 16 5-8 13 20Z" fill="#2165df"/><path d="m11 22 6-10 6 11-6-4Z" fill="white"/><path d="M1 36Q18 27 43 36Q21 33 10 41Z" fill="#ffc932"/></svg><strong>Перші кроки українців<br>у Швейцарії</strong></div><button id="fresh" aria-label="Новий чат" data-i="plus"></button></div>
+<section id="view">
+<div class="wrap" id="welcome">
+<svg class="art" viewBox="0 0 460 185" aria-label="Швейцарські Альпи та озеро" role="img">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ddf0ff"/><stop offset="1" stop-color="white"/></linearGradient>
+<path id="pine" d="M0 0-7 16H-4L-11 29H-6L-14 44H14L6 29H11L4 16H7Z"/>
+<g id="house"><path fill="#fff8e6" d="M0 0h32v19H0z"/><path fill="#ec7852" d="M-4 2 5-9H27L36 2Z"/><path fill="#41628a" d="M5 6h5v6H5zm16 0h6v13h-6z"/></g>
+</defs>
+<path fill="url(#sky)" d="M50 144Q53 69 128 64Q171 0 237 25Q326-8 368 82Q404 79 415 147Z"/>
+<circle cx="145" cy="65" r="34" fill="#ffda56"/>
+<path fill="#b5dbff" d="m18 145 86-67 44 34 73-55 63 46 54-41 100 84Z"/>
+<path fill="#79b2ee" d="m70 145 93-70 21 9 58-70 32 44 13-5 78 96Z"/>
+<path fill="#478bdb" d="m242 14 32 44 13-5 78 96-86-19-15-34-24-12 10-19Z"/>
+<path fill="#fff" d="m199 66 43-52 32 44 13-5 22 27-23-12-8 9-19-19 3 14-22-27-15 21 2-13Z"/>
+<path fill="#5198e4" d="m42 146 93-50 62 31 32-30 79 51Z"/>
+<path fill="#92c9b7" d="M165 148Q244 130 312 104T445 148Z"/>
+<path fill="#5eac99" d="M12 148Q84 103 152 133L216 150Z"/>
+<path fill="#86cafa" d="M56 150H413L311 163H144Z"/>
+<path fill="none" stroke="#91d4ff" stroke-width="4" stroke-linecap="round" d="M155 169h82m16 0h42m-92 8h56"/>
+<path stroke="#39567d" stroke-width="3" d="M332 119V30"/>
+<path fill="#f34748" d="M333 31q12-7 24-2t24-1v32q-12 6-24 1t-24 2Z"/>
+<path stroke="white" stroke-width="6" d="M356 35v20m-10-10h20"/>
+<use href="#house" x="288" y="115"/><use href="#house" transform="translate(329 125) scale(.72)"/>
+<g fill="#236c83"><use href="#pine" transform="translate(92 91) scale(1.3)"/><use href="#pine" x="117" y="105"/><use href="#pine" x="372" y="105"/></g>
+<g fill="#234e7e"><use href="#pine" x="69" y="107"/><use href="#pine" transform="translate(393 86) scale(1.45)"/><use href="#pine" transform="translate(419 117) scale(.75)"/><path d="M9 151q70-14 138 0zm301 0q60-18 139 0Z"/></g>
+<path fill="none" stroke="#426995" stroke-width="2" stroke-linecap="round" d="M74 50q6-2 10 4 3-7 10-7m-1-12q5 0 8 4 2-6 8-6"/>
+</svg>
+<h1>Чим можу допомогти?</h1>
+<p>Запитайте про перші кроки та життя у Швейцарії.</p>
+<div id="cards"></div>
+</div>
+<div class="wrap" id="messages" aria-live="polite"></div>
+</section>
+<div class="bottom"><div class="wrap">
+<div id="status" role="status" aria-live="polite"></div><div class="row composer"><textarea rows="1" id="question" aria-label="Ваше запитання" placeholder="Напишіть запитання…"></textarea><span id="voice" hidden></span><button id="mic" data-i="mic" aria-label="Голосове повідомлення (демо)"></button><button class="blue" id="send" data-i="send" aria-label="Надіслати"></button></div>
+<small>Демоверсія · Відповіді наведено для прикладу</small></div></div>
+</main>
+<dialog id="info"><b>Перші кроки українців у Швейцарії</b><p>Це макет майбутнього помічника. Спробуйте вибрати тему, написати запитання або надіслати тестове голосове повідомлення. Мікрофон не вмикається. Нові чати доступні до оновлення сторінки.</p><form method="dialog"><button class="blue">Зрозуміло</button></form></dialog>
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script src="ui.js"></script>
+</html>
